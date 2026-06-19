@@ -1,0 +1,400 @@
+{
+  "potions": [
+    {
+      "id": "block_potion",
+      "name": "Block Potion",
+      "rarity": "common",
+      "tier_score": 4.0,
+      "description": "Gain 12 Block.",
+      "character": null,
+      "notes": "前期过渡尚可，后期12点护甲意义不大。"
+    },
+    {
+      "id": "dexterity_potion",
+      "name": "Dexterity Potion",
+      "rarity": "common",
+      "tier_score": 5.5,
+      "description": "Gain 2 Dexterity.",
+      "character": null,
+      "notes": "配合全身撞击或高格挡牌收益不错，适合防御型卡组。"
+    },
+    {
+      "id": "energy_potion",
+      "name": "Energy Potion",
+      "rarity": "common",
+      "tier_score": 7.0,
+      "description": "Gain 2 Energy.",
+      "character": null,
+      "notes": "万能药水，额外能量意味着更多操作空间，几乎什么时候都用得上。"
+    },
+    {
+      "id": "explosive_potion",
+      "name": "Explosive Potion",
+      "rarity": "common",
+      "tier_score": 6.5,
+      "description": "Deal 10 damage to ALL enemies.",
+      "character": null,
+      "notes": "清群怪优秀，尤其在一层打三柱神和地精小队时效果拔群。"
+    },
+    {
+      "id": "fear_potion",
+      "name": "Fear Potion",
+      "rarity": "common",
+      "tier_score": 4.5,
+      "description": "Apply 3 Vulnerable.",
+      "character": null,
+      "notes": "增伤用，配合高爆发卡组能在关键回合打出巨额伤害。"
+    },
+    {
+      "id": "fire_potion",
+      "name": "Fire Potion",
+      "rarity": "common",
+      "tier_score": 5.0,
+      "description": "Deal 20 damage.",
+      "character": null,
+      "notes": "稳定的20点直伤，一层用来补刀精英或Boss非常可靠。"
+    },
+    {
+      "id": "flex_potion",
+      "name": "Flex Potion",
+      "rarity": "common",
+      "tier_score": 3.5,
+      "description": "Gain 5 Strength. At the end of your turn, lose 5 Strength.",
+      "character": null,
+      "notes": "当回合爆发用，配合旋风和多重攻击有奇效，但需注意力量会消失。"
+    },
+    {
+      "id": "gamblers_brew",
+      "name": "Gambler's Brew",
+      "rarity": "common",
+      "tier_score": 6.0,
+      "description": "Discard any number of cards, then draw that many.",
+      "character": null,
+      "notes": "滤牌神药，关键回合找核心牌或摆脱废牌时极其有用。"
+    },
+    {
+      "id": "liquid_memories",
+      "name": "Liquid Memories",
+      "rarity": "common",
+      "tier_score": 7.5,
+      "description": "Shuffle a copy of a card from your discard pile into your draw pile. It costs 0 this turn.",
+      "character": null,
+      "notes": "复制关键牌(如催化、幽魂形态)的优质药水，0费使用更是锦上添花。"
+    },
+    {
+      "id": "power_potion",
+      "name": "Power Potion",
+      "rarity": "common",
+      "tier_score": 6.5,
+      "description": "Choose 1 of 3 random Power cards to add to your hand. It costs 0 this turn.",
+      "character": null,
+      "notes": "随机找能力牌，0费打出，上限很高但也看脸。"
+    },
+    {
+      "id": "regen_potion",
+      "name": "Regen Potion",
+      "rarity": "common",
+      "tier_score": 5.0,
+      "description": "Gain 5 Regen.",
+      "character": null,
+      "notes": "每回合回复生命，适合持久战，但回复量在后期略显不足。"
+    },
+    {
+      "id": "speed_potion",
+      "name": "Speed Potion",
+      "rarity": "common",
+      "tier_score": 4.5,
+      "description": "Gain 5 Dexterity. At the end of your turn, lose 5 Dexterity.",
+      "character": null,
+      "notes": "当回合格挡爆发，配合壁垒或清算等牌能保留敏捷收益。"
+    },
+    {
+      "id": "strength_potion",
+      "name": "Strength Potion",
+      "rarity": "common",
+      "tier_score": 6.0,
+      "description": "Gain 2 Strength.",
+      "character": null,
+      "notes": "简单实用的常驻力量增益，配合多段攻击牌收益可观。"
+    },
+    {
+      "id": "swift_potion",
+      "name": "Swift Potion",
+      "rarity": "common",
+      "tier_score": 5.5,
+      "description": "Draw 3 cards.",
+      "character": null,
+      "notes": "过牌药水，找关键牌或补充手牌都很好用。"
+    },
+    {
+      "id": "weak_potion",
+      "name": "Weak Potion",
+      "rarity": "common",
+      "tier_score": 4.0,
+      "description": "Apply 3 Weak.",
+      "character": null,
+      "notes": "减伤用，面对高伤害敌人时能有效降低战损。"
+    },
+    {
+      "id": "blessing_of_the_forge",
+      "name": "Blessing of the Forge",
+      "rarity": "common",
+      "tier_score": 5.0,
+      "description": "Upgrade all cards in your hand for the rest of combat.",
+      "character": null,
+      "notes": "战斗中临时升级手牌，配合高费牌或关键牌效果显著。"
+    },
+    {
+      "id": "blood_potion",
+      "name": "Blood Potion",
+      "rarity": "common",
+      "tier_score": 5.5,
+      "description": "Heal 20% of your Max HP.",
+      "character": "ironclad",
+      "notes": "铁甲战士专属，百分比回血在低血量时效果极佳。"
+    },
+    {
+      "id": "bottled_miracle",
+      "name": "Bottled Miracle",
+      "rarity": "common",
+      "tier_score": 4.5,
+      "description": "Add a Miracle into your hand.",
+      "character": "watcher",
+      "notes": "观者专属，提供额外0费能量牌，帮助进入和退出姿态。"
+    },
+    {
+      "id": "steroid_potion",
+      "name": "Steroid Potion",
+      "rarity": "common",
+      "tier_score": 5.0,
+      "description": "Gain 3 Strength. At the end of your turn, lose 3 Strength.",
+      "character": null,
+      "notes": "Flex Potion的上位替代，当回合爆发更高。"
+    },
+    {
+      "id": "poison_potion",
+      "name": "Poison Potion",
+      "rarity": "common",
+      "tier_score": 5.0,
+      "description": "Apply 6 Poison.",
+      "character": null,
+      "notes": "毒体系过渡药水，配合 Catalyst 有奇效。"
+    },
+    {
+      "id": "distilled_chaos",
+      "name": "Distilled Chaos",
+      "rarity": "uncommon",
+      "tier_score": 6.0,
+      "description": "Play the top 3 cards of your draw pile.",
+      "character": null,
+      "notes": "随机打出手牌库顶的牌，上限极高但也可能坑自己，适合卡组质量高时使用。"
+    },
+    {
+      "id": "duplication_potion",
+      "name": "Duplication Potion",
+      "rarity": "uncommon",
+      "tier_score": 8.5,
+      "description": "This turn, your next card is played twice.",
+      "character": null,
+      "notes": "顶级药水之一，双倍催化、双倍幽魂、双倍暴走，效果爆炸。"
+    },
+    {
+      "id": "elixir_potion",
+      "name": "Elixir Potion",
+      "rarity": "uncommon",
+      "tier_score": 5.0,
+      "description": "Exhaust ALL non-status, non-curse cards in your hand.",
+      "character": null,
+      "notes": "烧牌药水，精简手牌或触发烧牌收益时使用。"
+    },
+    {
+      "id": "essence_of_darkness",
+      "name": "Essence of Darkness",
+      "rarity": "uncommon",
+      "tier_score": 5.5,
+      "description": "Channel 1 Dark. Trigger the passive of all your Dark orbs.",
+      "character": "defect",
+      "notes": "故障机器人专属，暗球爆发，配合暗球流打出巨额伤害。"
+    },
+    {
+      "id": "essence_of_steel",
+      "name": "Essence of Steel",
+      "rarity": "uncommon",
+      "tier_score": 4.5,
+      "description": "Gain 4 Plated Armor.",
+      "character": null,
+      "notes": "每回合获得护甲，适合长期战斗，但出场较慢。"
+    },
+    {
+      "id": "fairy_in_a_bottle",
+      "name": "Fairy in a Bottle",
+      "rarity": "uncommon",
+      "tier_score": 7.0,
+      "description": "When you would die, instead heal to 30% of your Max HP and remove this potion.",
+      "character": null,
+      "notes": "保命神药，相当于多一条命，面对Boss时心理安全感大增。"
+    },
+    {
+      "id": "focus_potion",
+      "name": "Focus Potion",
+      "rarity": "uncommon",
+      "tier_score": 7.5,
+      "description": "Gain 2 Focus.",
+      "character": "defect",
+      "notes": "故障机器人顶级药水，2点聚焦对球体系的提升巨大。"
+    },
+    {
+      "id": "heart_of_iron",
+      "name": "Heart of Iron",
+      "rarity": "uncommon",
+      "tier_score": 5.0,
+      "description": "Gain 12 Block. Deal 12 damage.",
+      "character": "ironclad",
+      "notes": "铁甲战士专属，攻防兼备，简单实用。"
+    },
+    {
+      "id": "liquid_bronze",
+      "name": "Liquid Bronze",
+      "rarity": "uncommon",
+      "tier_score": 4.5,
+      "description": "Gain 3 Thorns.",
+      "character": null,
+      "notes": "反伤药水，面对多段攻击敌人(如六火)时效果拔群。"
+    },
+    {
+      "id": "snecko_oil",
+      "name": "Snecko Oil",
+      "rarity": "uncommon",
+      "tier_score": 6.5,
+      "description": "Draw 4 cards. Randomize the costs of all cards in your hand.",
+      "character": null,
+      "notes": "滤牌+随机费用，配合Snecko眼或高费卡组有奇效，但也可能卡手。"
+    },
+    {
+      "id": "stance_potion",
+      "name": "Stance Potion",
+      "rarity": "uncommon",
+      "tier_score": 6.5,
+      "description": "Enter Calm. Enter Wrath.",
+      "character": "watcher",
+      "notes": "观者专属，一管药水进出两种姿态，配合神格过渡非常强力。"
+    },
+    {
+      "id": "attack_potion",
+      "name": "Attack Potion",
+      "rarity": "uncommon",
+      "tier_score": 5.5,
+      "description": "Choose 1 of 3 random Attack cards to add to your hand. It costs 0 this turn.",
+      "character": null,
+      "notes": "随机找攻击牌，0费打出，缺输出时可靠的选择。"
+    },
+    {
+      "id": "ancient_potion",
+      "name": "Ancient Potion",
+      "rarity": "uncommon",
+      "tier_score": 6.0,
+      "description": "Gain 1 Artifact.",
+      "character": null,
+      "notes": "抵挡一次负面效果，对抗老头、三本书等敌人时效果显著。"
+    },
+    {
+      "id": "colorless_potion",
+      "name": "Colorless Potion",
+      "rarity": "uncommon",
+      "tier_score": 5.0,
+      "description": "Choose 1 of 3 random Colorless cards to add to your hand. It costs 0 this turn.",
+      "character": null,
+      "notes": "随机无色牌，可能出神卡(如泼脏水、恐怖)也可能出废牌。"
+    },
+    {
+      "id": "cunning_potion",
+      "name": "Cunning Potion",
+      "rarity": "uncommon",
+      "tier_score": 5.0,
+      "description": "Add 2 random cards that draw cards to your hand. They cost 0 this turn.",
+      "character": "silent",
+      "notes": "猎人专属，补充过牌手段，帮助快速滤牌。"
+    },
+    {
+      "id": "skill_potion",
+      "name": "Skill Potion",
+      "rarity": "uncommon",
+      "tier_score": 5.5,
+      "description": "Choose 1 of 3 random Skill cards to add to your hand. It costs 0 this turn.",
+      "character": null,
+      "notes": "随机找技能牌，0费打出，找防御或运转牌的好选择。"
+    },
+    {
+      "id": "smoke_bomb",
+      "name": "Smoke Bomb",
+      "rarity": "rare",
+      "tier_score": 7.0,
+      "description": "Escape from a non-boss combat. Enemies are removed from the game.",
+      "character": null,
+      "notes": "唯一能逃跑的药水，遇到难缠的精英时拿来跑路保命。不能对Boss使用。"
+    },
+    {
+      "id": "ghost_in_a_jar",
+      "name": "Ghost in a Jar",
+      "rarity": "rare",
+      "tier_score": 9.0,
+      "description": "Gain 1 Intangible.",
+      "character": null,
+      "notes": "顶级药水！1层无实体意味着免疫本回合所有伤害，关键回合保命的神器。"
+    },
+    {
+      "id": "cultist_potion",
+      "name": "Cultist Potion",
+      "rarity": "rare",
+      "tier_score": 6.0,
+      "description": "Gain 1 Ritual.",
+      "character": null,
+      "notes": "每回合+3力量，持久战越打越强，但需要时间积累。"
+    },
+    {
+      "id": "entropic_brew",
+      "name": "Entropic Brew",
+      "rarity": "rare",
+      "tier_score": 8.0,
+      "description": "Fill all empty potion slots with random potions.",
+      "character": null,
+      "notes": "一瓶变多瓶，收益上限极高，但随机性也大，建议在有空位时使用。"
+    },
+    {
+      "id": "essence_block",
+      "name": "Essence Block",
+      "rarity": "rare",
+      "tier_score": 5.0,
+      "description": "Gain 30 Block. You can no longer gain Block this combat.",
+      "character": null,
+      "notes": "瞬间大量护甲但之后无法获得护甲，适合最后一回合或确定能结束战斗时使用。"
+    },
+    {
+      "id": "fruit_juice",
+      "name": "Fruit Juice",
+      "rarity": "rare",
+      "tier_score": 8.5,
+      "description": "Gain 5 Max HP.",
+      "character": null,
+      "notes": "永久增加最大生命值，全游戏最珍贵的药水之一，任何时候喝都不亏。"
+    },
+    {
+      "id": "ambrosia",
+      "name": "Ambrosia",
+      "rarity": "rare",
+      "tier_score": 8.0,
+      "description": "Enter Divinity.",
+      "character": "watcher",
+      "notes": "观者专属，直接进入神格姿态，下回合三倍伤害，秒杀级别的爆发。"
+    },
+    {
+      "id": "soul_potion",
+      "name": "Soul Potion",
+      "rarity": "rare",
+      "tier_score": 7.5,
+      "description": "Choose 1 of 3 random cards from your exhaust pile to add to your hand. It costs 0 this turn.",
+      "character": null,
+      "notes": "从消耗堆回收关键牌，配合消耗体系(如腐化)有极强的回收能力。"
+    }
+  ]
+}

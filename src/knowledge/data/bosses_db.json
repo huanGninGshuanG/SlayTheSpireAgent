@@ -1,0 +1,193 @@
+{
+  "bosses": [
+    {
+      "id": "slime_boss",
+      "name": "Slime Boss",
+      "act": 1,
+      "max_hp": 140,
+      "description": "A massive slime that splits into two smaller slimes when its HP drops below half. The two smaller slimes have different attack patterns and share a single HP pool.",
+      "strategy_tips": "1. 前50%血量尽量多输出，确保分裂后能快速清掉小史莱姆。2. AOE伤害牌(如旋风斩、扫腿)在分裂后效果极佳。3. 如果输出不足，优先集火其中一个以减少输出压力。4. 避免带过多能力牌，分裂后节奏会变快。",
+      "attack_patterns": [
+        { "name": "Tackle", "damage": 8, "description": "普通攻击" },
+        { "name": "Slime Crush", "damage": 16, "description": "重击，隔回合使用" },
+        { "name": "Goop Spray", "damage": 0, "description": "施加2层易伤和2层虚弱，仅在分裂前使用" },
+        { "name": "Split", "damage": 0, "description": "HP低于50%时分裂成两个小史莱姆" }
+      ],
+      "split_forms": [
+        {
+          "name": "Small Slime (Attack)",
+          "damage_per_turn": 8,
+          "description": "每次攻击造成8点伤害"
+        },
+        {
+          "name": "Small Slime (Debuff)",
+          "damage_per_turn": 0,
+          "description": "施加负面效果"
+        }
+      ]
+    },
+    {
+      "id": "the_guardian",
+      "name": "The Guardian",
+      "act": 1,
+      "max_hp": 120,
+      "description": "An ancient mechanical sentinel with two modes: offensive and defensive. It starts in defensive mode with thick armor, then switches to offensive mode after its armor is broken.",
+      "strategy_tips": "1. 开局有高额护甲(40点)，需要先破甲才能造成实质伤害。2. 攻击模式时每回合造成大量伤害，需要足够格挡。3. 他的多段攻击(5x2)配合易伤会非常痛。4. 如果卡组有穿甲或破甲能力，能显著缩短战斗时间。",
+      "attack_patterns": [
+        { "name": "Fierous Bash", "damage": 6, "description": "普通攻击" },
+        { "name": "Vent Steam", "damage": 0, "description": "施加2层虚弱和2层易伤" },
+        { "name": "Whirlwind", "damage": 5, "description": "每回合攻击次数递增，起始为1次" },
+        { "name": "Defensive Mode", "damage": 0, "description": "获得40护甲，转换形态" }
+      ]
+    },
+    {
+      "id": "hexaghost",
+      "name": "Hexaghost",
+      "act": 1,
+      "max_hp": 140,
+      "description": "A fiery six-headed ghost that inflicts Burn status cards into your deck. Its most dangerous attack scales with the number of cards in your draw pile.",
+      "strategy_tips": "1. 招牌技能'地狱火'伤害取决于抽牌堆卡牌数量，卡组越厚伤害越高。2. 灼烧牌会不断塞入牌组，需要烧牌或过牌能力来应对。3. 尽量精简卡组以降低地狱火伤害。4. 每次攻击6下，所以荆棘或反伤效果很好。5. 最初的回合会先上Buff，可以利用这个回合做准备。",
+      "attack_patterns": [
+        { "name": "Inferno", "damage": 6, "description": "连续攻击6次，每次6点伤害。每回合减少1次攻击(6->5->4...)" },
+        { "name": "Hellfire", "damage": 0, "description": "每张抽牌堆的牌造成1点伤害x2，然后塞入2张灼烧" },
+        { "name": "Sear", "damage": 6, "description": "攻击并塞入1张灼烧" },
+        { "name": "Divider", "damage": 0, "description": "每张抽牌堆的牌造成1点伤害，仅在回合开始时使用" }
+      ]
+    },
+    {
+      "id": "the_champ",
+      "name": "The Champ",
+      "act": 2,
+      "max_hp": 300,
+      "description": "A powerful gladiator who starts combat relatively passive but becomes extremely aggressive when his HP drops below 50%. He gains Strength, debuffs, and uses powerful executes.",
+      "strategy_tips": "1. 前50%血量阶段要尽快输出，因为他后半段会变得极其危险。2. HP低于50%后他会清除所有负面状态并获得力量加成。3. 后半段有即死级技能'处决'，血量低时会被直接斩杀。4. 建议在前半段留存关键技能，等进入第二阶段后爆发输出。5. 易伤和虚弱在第二阶段尤为重要。",
+      "attack_patterns": [
+        { "name": "Slash", "damage": 12, "description": "普通攻击" },
+        { "name": "Heavy Slash", "damage": 16, "description": "较重攻击" },
+        { "name": "Defensive Stance", "damage": 0, "description": "获得15护甲" },
+        { "name": "Taunt", "damage": 0, "description": "施加2层易伤和2层虚弱" },
+        { "name": "Execute", "damage": 12, "description": "如果敌人HP低于50%，造成双倍伤害(24)" },
+        { "name": "Anger", "damage": 0, "description": "HP低于50%时触发，清除所有负面效果并获得力量" },
+        { "name": "Face Slap", "damage": 0, "description": "施加2层易伤和2层虚弱(第二阶段)" },
+        { "name": "Execute (Enraged)", "damage": 16, "description": "狂暴后的处决，伤害更高" }
+      ]
+    },
+    {
+      "id": "bronze_automaton",
+      "name": "Bronze Automaton",
+      "act": 2,
+      "max_hp": 280,
+      "description": "A mechanical construct that summons Orbs and occasionally uses a devastating hyperbeam attack. Managing the Orbs is key to survival.",
+      "strategy_tips": "1. 召唤的小球(Orb)会协助攻击，需要优先处理。2. 注意'充能'倒计时，充能满后释放'炎爆'造成大量AOE伤害。3. 如果在炎爆回合有足够的格挡可以硬吃，或者在那之前击杀。4. 召唤类角色(如故障机器人)的球体会被青铜自动机压制。5. 在它召唤的回合是输出的好时机。",
+      "attack_patterns": [
+        { "name": "Strike", "damage": 10, "description": "普通攻击" },
+        { "name": "Summon Orbs", "damage": 0, "description": "召唤3个小球协助战斗" },
+        { "name": "Support Orbs", "damage": 0, "description": "小球攻击：造成4-6点伤害或施加负面效果" },
+        { "name": "Hyper Beam", "damage": 30, "description": "充能后释放的强力AOE攻击，对所有敌人造成30点伤害" },
+        { "name": "Charge Up", "damage": 0, "description": "为炎爆充能，充能满3层后释放" }
+      ]
+    },
+    {
+      "id": "the_collector",
+      "name": "The Collector",
+      "act": 2,
+      "max_hp": 260,
+      "description": "A mysterious collector who summons minions and debuffs the player. She steals strength from you and empowers her minions.",
+      "strategy_tips": "1. 她会召唤小怪(2个尖刺怪或1个青铜盗贼)，需要快速清理。2. 每回合会偷取你的力量给自己，力量型卡组会被克制。3. 小怪在场时她的某些技能会更强力。4. 优先击杀小怪后再集火本体。5. AOE伤害在这里非常有效。",
+      "attack_patterns": [
+        { "name": "Drain", "damage": 8, "description": "攻击并偷取2点力量" },
+        { "name": "Summon", "damage": 0, "description": "召唤2个尖刺怪或1个青铜盗贼" },
+        { "name": "Mega Debuff", "damage": 0, "description": "施加2层易伤、2层虚弱和2层脆弱" },
+        { "name": "Flame Orb", "damage": 6, "description": "对小怪进行增益或攻击玩家" }
+      ]
+    },
+    {
+      "id": "donu_and_deca",
+      "name": "Donu & Deca",
+      "act": 3,
+      "max_hp": 250,
+      "description": "A duo boss fight against two shapes: Donu (triangle) and Deca (square). They must both be defeated to win. Donu focuses on strength scaling and damage, while Deca focuses on blocking and debuffs.",
+      "strategy_tips": "1. 两个Boss必须都击杀才能获胜，分开计算血量。2. Donu每回合给双方+3力量，随时间推移越来越强，需要优先击杀。3. Deca会塞黏液牌并给双方加护甲，比较烦人但威胁较低。4. 标准策略是优先集火Donu，然后再处理Deca。5. AOE伤害可以同时输出两者，效率最高。",
+      "attack_patterns": [
+        {
+          "name": "Donu",
+          "patterns": [
+            { "name": "Donu Tackle", "damage": 10, "description": "普通攻击" },
+            { "name": "Circle of Power", "damage": 0, "description": "双方获得3点力量" },
+            { "name": "Donu Swipe", "damage": 15, "description": "较重攻击" }
+          ]
+        },
+        {
+          "name": "Deca",
+          "patterns": [
+            { "name": "Deca Tackle", "damage": 8, "description": "普通攻击" },
+            { "name": "Square of Protection", "damage": 0, "description": "双方获得16护甲" },
+            { "name": "Deca Debuff", "damage": 0, "description": "塞入2张黏液牌到抽牌堆" }
+          ]
+        }
+      ],
+      "notes": "每回合Donu和Deca各行动一次，顺序随机。"
+    },
+    {
+      "id": "time_eater",
+      "name": "Time Eater",
+      "act": 3,
+      "max_hp": 456,
+      "description": "A massive mechanical being that controls the flow of time. It punishes players who play too many cards per turn by ending their turn and healing itself.",
+      "strategy_tips": "1. 核心机制：每打出12张牌后他会清空计数器并结束你的回合，同时回血。2. 需要精确计算每回合打出的牌数，尽量在12张以内规划。3. 高费慢速卡组(如鸡煲、力量战)在这里表现更好。4. 低费过牌快的卡组(如毒猎、小刀猎)会被严重克制。5. 他的攻击有规律可循，可以在他攻击回合全力输出。6. 记住他的计数器，避免在快满时浪费关键牌。",
+      "attack_patterns": [
+        { "name": "Tentacle", "damage": 10, "description": "普通攻击，使用2-3次" },
+        { "name": "Reverberating Clang", "damage": 18, "description": "重击" },
+        { "name": "Time Warp", "damage": 0, "description": "每12张牌触发，结束玩家回合并恢复生命" },
+        { "name": "Rewind", "damage": 0, "description": "施加2层虚弱和2层易伤" },
+        { "name": "Haste", "damage": 0, "description": "获得2层人工制品，持续到战斗结束" }
+      ]
+    },
+    {
+      "id": "awakened_one",
+      "name": "Awakened One",
+      "act": 3,
+      "max_hp": 300,
+      "description": "A cult leader who transforms into a more powerful form after being defeated once. The Awakened One gains Strength every time the player plays a Power card.",
+      "strategy_tips": "1. 核心机制：每当你打出一张能力牌，他就获得1点力量。2. 能力牌多的卡组会被严重克制(如机器人、万物皆可化)。3. 第一阶段尽量少打能力牌，或先用能力牌堆高输出再打。4. 击败第一阶段后会复活进入第二阶段，清除所有负面状态。5. 第二阶段他会召唤小信徒助战，需要注意。6. 第一阶段输出够快的话可以在他叠高力量前击杀。",
+      "attack_patterns": [
+        {
+          "name": "Phase 1",
+          "patterns": [
+            { "name": "Dark Slash", "damage": 10, "description": "普通攻击" },
+            { "name": "Soul Strike", "damage": 15, "description": "重击" },
+            { "name": "Power Through", "damage": 0, "description": "塞入2张灼烧到弃牌堆" },
+            { "name": "Rebirth", "damage": 0, "description": "HP归0时复活，进入第二阶段" }
+          ]
+        },
+        {
+          "name": "Phase 2",
+          "patterns": [
+            { "name": "Divine Slash", "damage": 12, "description": "更强力的攻击" },
+            { "name": "Curse", "damage": 0, "description": "塞入2张伤口到弃牌堆" },
+            { "name": "Summon Minion", "damage": 0, "description": "召唤一个小信徒(3点力量，5点HP)" },
+            { "name": "Buff", "damage": 0, "description": "获得5点力量" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "corrupt_heart",
+      "name": "Corrupt Heart",
+      "act": 4,
+      "max_hp": 800,
+      "description": "The final boss of Act 4, unlocked by collecting the three keys. The Corrupt Heart has multiple phases and devastating attacks, including a massive attack that hits for huge damage multiple times.",
+      "strategy_tips": "1. 需要集齐三把钥匙(红钥匙、绿钥匙、蓝钥匙)才能挑战。2. 心之律：每回合最多受到300点伤害(单回合锁伤)。3. 第3回合会发动'律动重击'：连续攻击15次，每次1点伤害(无视格挡)，然后攻击一次造成X点伤害(X=玩家每场战斗打出的牌数x2)。这场战斗打出少于30张牌才能不受伤害。4. 第4回合后进入循环：每4回合一次强力AOE(40点伤害)。5. 每回合会塞入2张伤口到弃牌堆，需要烧牌能力。6. 开局有强化：获得一层人工制品，需用消耗牌解除。7. 推荐携带足够的烧牌、过牌和大量格挡手段。",
+      "attack_patterns": [
+        { "name": "Heart's Blessing", "damage": 0, "description": "战斗开始时获得一层人工制品(持续到战斗结束)" },
+        { "name": "Debuff", "damage": 0, "description": "施加2层易伤和2层虚弱" },
+        { "name": "Wound Assault", "damage": 0, "description": "塞入2张伤口到弃牌堆" },
+        { "name": "Invincible", "damage": 0, "description": "被动：每回合最多受到300点伤害" },
+        { "name": "Echo Assault", "damage": 0, "description": "连续攻击15次，每次1点伤害(无视格挡)。本场战斗每打出1张牌造成2点伤害" },
+        { "name": "Blood Shots", "damage": 6, "description": "连续攻击3次，每次6点伤害" },
+        { "name": "Beat of Death", "damage": 1, "description": "被动：每打出一张牌受到1点伤害" },
+        { "name": "Buffet", "damage": 40, "description": "强力AOE攻击，每4回合使用一次" }
+      ]
+    }
+  ]
+}

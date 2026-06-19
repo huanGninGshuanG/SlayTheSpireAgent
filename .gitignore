@@ -1,0 +1,27 @@
+# Slay the Spire Agent
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.log
+
+# Environment
+.env
+
+# IDE
+.vscode/
+.idea/
+.claude/
+
+# Reports
+reports/
+
+# Sample data
+communication_mod_example.json
+
+# OS
+.DS_Store
+Thumbs.db

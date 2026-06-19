@@ -1,0 +1,1784 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "description": "Comprehensive Slay the Spire relic database with synergy and strategy information",
+    "last_updated": "2026-06-19"
+  },
+  "relics": [
+    {
+      "id": "burning_blood",
+      "name": "Burning Blood",
+      "tier": "starter",
+      "tier_score": 5.0,
+      "description": "At the end of combat, heal 6 HP.",
+      "character": "IRONCLAD",
+      "synergy_cards": [
+        "feed",
+        "reaper",
+        "offering",
+        "combust"
+      ],
+      "notes": "铁甲战士起始遗物。提供稳定的战后回复，配合高血量加成效果更佳。前期允许更激进地走精英路线。"
+    },
+    {
+      "id": "ring_of_the_snake",
+      "name": "Ring of the Snake",
+      "tier": "starter",
+      "tier_score": 5.5,
+      "description": "At the start of each combat, draw 2 additional cards.",
+      "character": "SILENT",
+      "synergy_cards": [
+        "grand_finale",
+        "tactician",
+        "prepared",
+        "acrobatics"
+      ],
+      "notes": "静默猎手起始遗物。开局抽牌优势巨大，帮助快速上手关键牌。与弃牌体系和华丽收场有良好配合。"
+    },
+    {
+      "id": "cracked_core",
+      "name": "Cracked Core",
+      "tier": "starter",
+      "tier_score": 5.0,
+      "description": "At the start of each combat, evoke your rightmost orb and channel a Lightning.",
+      "character": "DEFECT",
+      "synergy_cards": [
+        "ball_lightning",
+        "cold_snap",
+        "electrodynamics",
+        "capacitor"
+      ],
+      "notes": "故障机器人起始遗物。开场自动发动一个闪电，提供前期伤害。球位相关构筑的基础组件。"
+    },
+    {
+      "id": "pure_water",
+      "name": "Pure Water",
+      "tier": "starter",
+      "tier_score": 5.0,
+      "description": "At the start of each combat, add a Miracle into your hand.",
+      "character": "WATCHER",
+      "synergy_cards": [
+        "rushdown",
+        "inner_peace",
+        "tantrum",
+        "wheel_kick"
+      ],
+      "notes": "观者起始遗物。开场提供1点额外能量，有助于快速进入姿态或打出高费牌。"
+    },
+    {
+      "id": "anchor",
+      "name": "Anchor",
+      "tier": "common",
+      "tier_score": 4.5,
+      "description": "Start each combat with 10 Block.",
+      "character": null,
+      "synergy_cards": [],
+      "notes": "战斗开始获得10点格挡，相当于免费抵挡一次普通攻击。前期表现优异，后期依然可用。"
+    },
+    {
+      "id": "bag_of_preparation",
+      "name": "Bag of Preparation",
+      "tier": "common",
+      "tier_score": 5.5,
+      "description": "At the start of each combat, draw 2 additional cards.",
+      "character": null,
+      "synergy_cards": [
+        "grand_finale",
+        "tactician"
+      ],
+      "notes": "开局多抽2张，万用强力遗物。加速启动速度，几乎所有卡组都受益。"
+    },
+    {
+      "id": "blood_vial",
+      "name": "Blood Vial",
+      "tier": "common",
+      "tier_score": 3.0,
+      "description": "At the start of each combat, heal 2 HP.",
+      "character": null,
+      "synergy_cards": [],
+      "notes": "每场战斗回复2点生命。可以升级为血之圣物（Boss遗物）。前期过渡用回血手段。"
+    },
+    {
+      "id": "boot",
+      "name": "The Boot",
+      "tier": "common",
+      "tier_score": 1.5,
+      "description": "Whenever you deal less than 5 unblocked attack damage, increase it to 5.",
+      "character": null,
+      "synergy_cards": [
+        "swift_strike",
+        "slice",
+        "strike",
+        "flurry_of_blows"
+      ],
+      "notes": "低于5点的未格挡伤害提升至5点。对多段低伤攻击有效，但总体强度有限。"
+    },
+    {
+      "id": "bronze_scales",
+      "name": "Bronze Scales",
+      "tier": "common",
+      "tier_score": 5.5,
+      "description": "Start each combat with 3 Thorns (every time you are attacked, deal 3 damage back).",
+      "character": null,
+      "synergy_cards": [
+        "flame_barrier",
+        "caltrops"
+      ],
+      "notes": "开场获得3点荆棘反伤。对多段攻击敌人效果拔群，群体战斗表现优异。"
+    },
+    {
+      "id": "centennial_puzzle",
+      "name": "Centennial Puzzle",
+      "tier": "common",
+      "tier_score": 4.0,
+      "description": "The first time you lose HP each combat, draw 3 cards.",
+      "character": null,
+      "synergy_cards": [
+        "pain",
+        "combust",
+        "mercury_hourglass"
+      ],
+      "notes": "首次受伤后抽3张牌。快速过牌找关键牌，受伤触发机制与自伤牌有配合。"
+    },
+    {
+      "id": "dream_catcher",
+      "name": "Dream Catcher",
+      "tier": "common",
+      "tier_score": 3.5,
+      "description": "At the end of a Rest Site, you may choose a card to add to your deck.",
+      "character": null,
+      "synergy_cards": [],
+      "notes": "在休息处额外选一张牌加入卡组。增加了休息处的价值，有利于精简构筑。"
+    },
+    {
+      "id": "happy_flower",
+      "name": "Happy Flower",
+      "tier": "common",
+      "tier_score": 4.5,
+      "description": "Every 3 turns, gain 1 Energy.",
+      "character": null,
+      "synergy_cards": [],
+      "notes": "每3回合获得1点能量。长期战斗效果显著，稳定的额外能量来源。"
+    },
+    {
+      "id": "lantern",
+      "name": "Lantern",
+      "tier": "common",
+      "tier_score": 4.5,
+      "description": "Gain 1 Energy on the first turn of each combat.",
+      "character": null,
+      "synergy_cards": [],
+      "notes": "首回合多1能量。有助于快速展开，对需要启动的卡组帮助很大。"
+    },
+    {
+      "id": "orichalcum",
+      "name": "Orichalcum",
+      "tier": "common",
+      "tier_score": 4.0,
+      "description": "At the end of your turn, gain 6 Block if you have no Block.",
+      "character": null,
+      "synergy_cards": [],
+      "notes": "回合末没有格挡时获得6点格挡。提供免费防护，在高难度下非常实用。"
+    },
+    {
+      "id": "pen_nib",
+      "name": "Pen Nib",
+      "tier": "common",
+      "tier_score": 5.5,
+      "description": "Every 10th Attack you play deals double damage.",
+      "character": null,
+      "synergy_cards": [
+        "whirlwind",
+        "bludgeon",
+        "heavy_strike",
+        "skewer"
+      ],
+      "notes": "每第10次攻击双倍伤害。配合高费高伤攻击牌效果爆炸，注意计数管理。"
+    },
+    {
+      "id": "preserved_insect",
+      "name": "Preserved Insect",
+      "tier": "common",
+      "tier_score": 5.5,
+      "description": "Enemies in Elites have 25% less HP.",
+      "character": null,
+      "synergy_cards": [],
+      "notes": "精英怪最大生命值降低25%。冲刺精英路线的神器，大幅降低精英战难度。"
+    },
+    {
+      "id": "red_skull",
+      "name": "Red Skull",
+      "tier": "common",
+      "tier_score": 3.5,
+      "description": "While your HP is at or below 50%, gain 3 additional Strength.",
+      "character": "IRONCLAD",
+      "synergy_cards": [
+        "limit_break",
+        "spot_weakness",
+        "inflame"
+      ],
+      "notes": "半血以下+3力量。铁甲战士专属，配合自伤机制和回血手段可主动触发。"
+    },
+    {
+      "id": "vajra",
+      "name": "Vajra",
+      "tier": "common",
+      "tier_score": 4.5,
+      "description": "Gain 1 Strength at the start of each combat.",
+      "character": null,
+      "synergy_cards": [
+        "sword_boomerang",
+        "pummel",
+        "ritual_dagger"
+      ],
+      "notes": "开场+1力量。朴实无华但泛用性极高，多段攻击卡收益更大。"
+    },
+    {
+      "id": "war_paint",
+      "name": "War Paint",
+      "tier": "common",
+      "tier_score": 4.0,
+      "description": "Upon pickup, upgrade 2 random Skills.",
+      "character": null,
+      "synergy_cards": [],
+      "notes": "拿起时随机升级2张技能牌。对技能多的卡组收益高，但随机性可能升级不想要的牌。"
+    },
+    {
+      "id": "whetstone",
+      "name": "Whetstone",
+      "tier": "common",
+      "tier_score": 3.5,
+      "description": "Upon pickup, upgrade 2 random Attacks.",
+      "character": null,
+      "synergy_cards": [],
+      "notes": "拿起时随机升级2张攻击牌。前期拿到收益较高，后期攻击牌升级优先级可能降低。"
+    },
+    {
+      "id": "akabeko",
+      "name": "Akabeko",
+      "tier": "common",
+      "tier_score": 4.0,
+      "description": "Your first Attack each combat deals 8 additional damage.",
+      "character": null,
+      "synergy_cards": [
+        "whirlwind",
+        "skewer",
+        "multi_cast",
+        "sword_boomerang"
+      ],
+      "notes": "每场战斗首次攻击+8伤害。配合高段数或AOE攻击牌收益最大化。"
+    },
+    {
+      "id": "ancient_tea_set",
+      "name": "Ancient Tea Set",
+      "tier": "common",
+      "tier_score": 4.0,
+      "description": "Whenever you enter a Rest Site, gain 2 Energy next turn.",
+      "character": null,
+      "synergy_cards": [],
+      "notes": "进入休息处后下一场战斗首回合+2能量。规划好路线可获得稳定的额外能量。"
+    },
+    {
+      "id": "oddly_smooth_stone",
+      "name": "Oddly Smooth Stone",
+      "tier": "common",
+      "tier_score": 4.5,
+      "description": "Gain 1 Dexterity at the start of each combat.",
+      "character": null,
+      "synergy_cards": [
+        "blur",
+        "after_image",
+        "frost",
+        "dexterity"
+      ],
+      "notes": "开场+1敏捷。所有格挡牌和技能都受益，防御向通用遗物。"
+    },
+    {
+      "id": "strawberry",
+      "name": "Strawberry",
+      "tier": "common",
+      "tier_score": 3.0,
+      "description": "Upon pickup, gain 7 Max HP.",
+      "character": null,
+      "synergy_cards": [],
+      "notes": "拿起时+7最大生命值。简单实用的生存向遗物，增加容错率。"
+    },
+    {
+      "id": "sundial",
+      "name": "Sundial",
+      "tier": "common",
+      "tier_score": 4.5,
+      "description": "Every 3 times you shuffle your draw pile, gain 2 Energy.",
+      "character": null,
+      "synergy_cards": [
+        "tactician",
+        "calculated_gamble",
+        "acrobatics",
+        "prepared"
+      ],
+      "notes": "每洗牌3次获得2能量。配合高过牌量的卡组可频繁触发，无限流核心组件之一。"
+    },
+    {
+      "id": "omamori",
+      "name": "Omamori",
+      "tier": "common",
+      "tier_score": 4.0,
+      "description": "Negate the next 2 Curses you obtain.",
+      "character": null,
+      "synergy_cards": [],
+      "notes": "免疫接下来的2张诅咒。配合诅咒获得源（如诅咒钥匙、事件）非常有效。"
+    },
+    {
+      "id": "art_of_war",
+      "name": "Art of War",
+      "tier": "uncommon",
+      "tier_score": 5.0,
+      "description": "If you do not play any Attack cards during your turn, gain 1 Energy next turn.",
+      "character": null,
+      "synergy_cards": [
+        "defragment",
+        "echo_form",
+        "wraith_form",
+        "power"
+      ],
+      "notes": "不打出攻击牌时下回合+1能量。适合技能/能力为主的卡组，如冰球机和毒贼。"
+    },
+    {
+      "id": "bag_of_marbles",
+      "name": "Bag of Marbles",
+      "tier": "uncommon",
+      "tier_score": 4.5,
+      "description": "At the start of each combat, apply 1 Vulnerable to ALL enemies.",
+      "character": null,
+      "synergy_cards": [
+        "whirlwind",
+        "immolate",
+        "die_die_die",
+        "hyperbeam"
+      ],
+      "notes": "开场给所有敌人上易伤。配合AOE爆发伤害极佳，全角色适用的强力增伤遗物。"
+    },
+    {
+      "id": "bottled_tornado",
+      "name": "Bottled Tornado",
+      "tier": "uncommon",
+      "tier_score": 5.0,
+      "description": "Upon pickup, choose a Power card. Start each combat with that card in your hand.",
+      "character": null,
+      "synergy_cards": [
+        "echo_form",
+        "wraith_form",
+        "demon_form",
+        "electrodynamics",
+        "deva_form"
+      ],
+      "notes": "将一张能力牌装瓶，开场必定在手。选择核心能力牌可以大幅提升卡组稳定性。"
+    },
+    {
+      "id": "bottled_lightning",
+      "name": "Bottled Lightning",
+      "tier": "uncommon",
+      "tier_score": 4.5,
+      "description": "Upon pickup, choose a Skill card. Start each combat with that card in your hand.",
+      "character": null,
+      "synergy_cards": [
+        "adrenaline",
+        "coolheaded",
+        "finesse"
+      ],
+      "notes": "将一张技能牌装瓶。常用开局的过牌或防御技能，确保第一回合有稳定操作。"
+    },
+    {
+      "id": "bottled_flame",
+      "name": "Bottled Flame",
+      "tier": "uncommon",
+      "tier_score": 4.0,
+      "description": "Upon pickup, choose an Attack card. Start each combat with that card in your hand.",
+      "character": null,
+      "synergy_cards": [
+        "whirlwind",
+        "immolate",
+        "glass_knife"
+      ],
+      "notes": "将一张攻击牌装瓶。适合快速清场或爆发输出，前期精英战表现优秀。"
+    },
+    {
+      "id": "darkstone_periapt",
+      "name": "Darkstone Periapt",
+      "tier": "uncommon",
+      "tier_score": 3.5,
+      "description": "Whenever you obtain a Curse, gain 6 Max HP.",
+      "character": null,
+      "synergy_cards": [],
+      "notes": "获得诅咒时+6最大生命。与诅咒相关的构筑配合，可以将诅咒转化为血量优势。"
+    },
+    {
+      "id": "du_vu_doll",
+      "name": "Du-Vu Doll",
+      "tier": "uncommon",
+      "tier_score": 4.5,
+      "description": "Gain 1 Strength for each Curse in your deck at the start of each combat.",
+      "character": null,
+      "synergy_cards": [
+        "curse_of_the_bell",
+        "ascenders_bane"
+      ],
+      "notes": "每张诅咒提供1点力量。配合诅咒钥匙或铃铛等诅咒来源，把诅咒变废为宝。"
+    },
+    {
+      "id": "fossilized_helix",
+      "name": "Fossilized Helix",
+      "tier": "uncommon",
+      "tier_score": 6.0,
+      "description": "Prevent the first time you would lose HP each combat.",
+      "character": null,
+      "synergy_cards": [
+        "offering",
+        "combust",
+        "pain"
+      ],
+      "notes": "每场战斗免伤一次。强大的生存遗物，可以无代价使用自伤牌或硬抗大伤害。"
+    },
+    {
+      "id": "gremlin_horn",
+      "name": "Gremlin Horn",
+      "tier": "uncommon",
+      "tier_score": 4.5,
+      "description": "Whenever an enemy dies, gain 1 Energy and draw 1 card.",
+      "character": null,
+      "synergy_cards": [
+        "whirlwind",
+        "immolate",
+        "die_die_die",
+        "hyperbeam"
+      ],
+      "notes": "敌人死亡时+1能量并抽1牌。群战滚雪球神器，AOE卡组可以打出爆炸节奏。"
+    },
+    {
+      "id": "horn_cleat",
+      "name": "Horn Cleat",
+      "tier": "uncommon",
+      "tier_score": 4.5,
+      "description": "At the start of each combat, gain 14 Block.",
+      "character": null,
+      "synergy_cards": [],
+      "notes": "开场获得14点格挡。比船锚更强的开局防御，抵挡第一轮攻击非常可靠。"
+    },
+    {
+      "id": "ice_cream",
+      "name": "Ice Cream",
+      "tier": "uncommon",
+      "tier_score": 5.5,
+      "description": "Energy is now conserved between turns.",
+      "character": null,
+      "synergy_cards": [
+        "whirlwind",
+        "skewer",
+        "multi_cast",
+        "conclude"
+      ],
+      "notes": "能量可以跨回合保留。配合高费消耗牌或能量过剩的卡组，能量利用率大幅提升。"
+    },
+    {
+      "id": "ink_bottle",
+      "name": "Ink Bottle",
+      "tier": "uncommon",
+      "tier_score": 4.5,
+      "description": "Whenever you play 10 cards, draw 1 card.",
+      "character": null,
+      "synergy_cards": [],
+      "notes": "每打出10张牌抽1张。高牌序卡组的额外过牌来源，长期战斗收益稳定。"
+    },
+    {
+      "id": "kunai",
+      "name": "Kunai",
+      "tier": "uncommon",
+      "tier_score": 5.5,
+      "description": "Whenever you play 3 Attacks in a single turn, gain 1 Dexterity.",
+      "character": null,
+      "synergy_cards": [
+        "blade_dance",
+        "shiv",
+        "claw",
+        "flurry_of_blows"
+      ],
+      "notes": "每回合打出3张攻击牌+1敏捷。多段攻击/飞刀贼核心成长遗物，配合手里剑效果拔群。"
+    },
+    {
+      "id": "matryoshka",
+      "name": "Matryoshka",
+      "tier": "uncommon",
+      "tier_score": 4.0,
+      "description": "The next 2 chests you open will each have 2 relics.",
+      "character": null,
+      "synergy_cards": [],
+      "notes": "下2个宝箱开出双遗物。宝箱路线规划的核心遗物，大幅提升遗物获取效率。"
+    },
+    {
+      "id": "meat_on_the_bone",
+      "name": "Meat on the Bone",
+      "tier": "uncommon",
+      "tier_score": 4.5,
+      "description": "If your HP is at or below 50% at the end of combat, heal 12 HP.",
+      "character": null,
+      "synergy_cards": [],
+      "notes": "半血以下战后回复12血。强大的续航遗物，残血回复效果显著，增加探索容错。"
+    },
+    {
+      "id": "mercury_hourglass",
+      "name": "Mercury Hourglass",
+      "tier": "uncommon",
+      "tier_score": 4.0,
+      "description": "At the end of your turn, deal 3 damage to ALL enemies.",
+      "character": null,
+      "synergy_cards": [],
+      "notes": "回合末对全体造成3点伤害。持续稳定的AOE伤害，破除人工制品和磨血效果显著。"
+    },
+    {
+      "id": "molten_egg",
+      "name": "Molten Egg",
+      "tier": "uncommon",
+      "tier_score": 5.0,
+      "description": "Whenever you add an Attack card to your deck, it is upgraded.",
+      "character": null,
+      "synergy_cards": [],
+      "notes": "所有新加入的攻击牌直接升级。前期拿到收益极高，大幅提升攻击牌质量。"
+    },
+    {
+      "id": "toxic_egg",
+      "name": "Toxic Egg",
+      "tier": "uncommon",
+      "tier_score": 5.0,
+      "description": "Whenever you add a Skill card to your deck, it is upgraded.",
+      "character": null,
+      "synergy_cards": [],
+      "notes": "所有新加入的技能牌直接升级。技能牌多的卡组收益巨大，相当于间接节省升级次数。"
+    },
+    {
+      "id": "shuriken",
+      "name": "Shuriken",
+      "tier": "uncommon",
+      "tier_score": 5.5,
+      "description": "Whenever you play 3 Attacks in a single turn, gain 1 Strength.",
+      "character": null,
+      "synergy_cards": [
+        "blade_dance",
+        "shiv",
+        "claw",
+        "flurry_of_blows"
+      ],
+      "notes": "每回合打出3张攻击牌+1力量。多段攻击角色的核心成长遗物，飞刀贼永久力量源。"
+    },
+    {
+      "id": "nunchaku",
+      "name": "Nunchaku",
+      "tier": "uncommon",
+      "tier_score": 4.5,
+      "description": "Every 10th Attack you play, gain 2 Energy.",
+      "character": null,
+      "synergy_cards": [
+        "blade_dance",
+        "shiv",
+        "claw"
+      ],
+      "notes": "每打出10张攻击牌获得2能量。多段攻击卡组稳定的额外能量来源。"
+    },
+    {
+      "id": "pantograph",
+      "name": "Pantograph",
+      "tier": "uncommon",
+      "tier_score": 4.0,
+      "description": "At the start of Boss combat, heal 25 HP.",
+      "character": null,
+      "synergy_cards": [],
+      "notes": "Boss战前回复25血。强大的Boss战续航遗物，让路线的休息处选择更灵活。"
+    },
+    {
+      "id": "paper_krane",
+      "name": "Paper Krane",
+      "tier": "uncommon",
+      "tier_score": 5.5,
+      "description": "Enemies with Vulnerable deal 40% less damage (instead of 25%).",
+      "character": "SILENT",
+      "synergy_cards": [
+        "crippling_poison",
+        "neutralize",
+        "pierecing_wail"
+      ],
+      "notes": "静默猎手专属。易伤减伤效果提升至40%，配合大量易伤来源提供显著减伤。"
+    },
+    {
+      "id": "paper_phrog",
+      "name": "Paper Phrog",
+      "tier": "uncommon",
+      "tier_score": 5.5,
+      "description": "Enemies with Vulnerable take 75% more damage (instead of 50%).",
+      "character": "IRONCLAD",
+      "synergy_cards": [
+        "bash",
+        "shockwave",
+        "thunderclap",
+        "uppercut"
+      ],
+      "notes": "铁甲战士专属。易伤增伤效果提升至75%，配合铁甲大量易伤来源伤害爆炸。"
+    },
+    {
+      "id": "self_forming_clay",
+      "name": "Self-Forming Clay",
+      "tier": "uncommon",
+      "tier_score": 3.5,
+      "description": "Whenever you lose HP, gain 1 Block at the start of your next turn.",
+      "character": null,
+      "synergy_cards": [
+        "combust",
+        "offering",
+        "pain"
+      ],
+      "notes": "受伤后下回合获得1层格挡。自伤构筑的叠甲手段，长期战斗收益可期待。"
+    },
+    {
+      "id": "mummified_hand",
+      "name": "Mummified Hand",
+      "tier": "uncommon",
+      "tier_score": 5.5,
+      "description": "Whenever you play a Power card, a random card in your hand costs 0 for the turn.",
+      "character": null,
+      "synergy_cards": [
+        "defragment",
+        "echo_form",
+        "biased_cognition",
+        "creative_ai"
+      ],
+      "notes": "打出能力牌后随机一张手牌费用为0。能力多的卡组可以创造极高的费用效率。"
+    },
+    {
+      "id": "potion_belt",
+      "name": "Potion Belt",
+      "tier": "uncommon",
+      "tier_score": 4.0,
+      "description": "Gain 2 Potion slots.",
+      "character": null,
+      "synergy_cards": [],
+      "notes": "药水栏位+2。药水流核心，增加药水资源储备，配合白兽雕像效果更佳。"
+    },
+    {
+      "id": "singing_bowl",
+      "name": "Singing Bowl",
+      "tier": "uncommon",
+      "tier_score": 5.0,
+      "description": "When adding cards to your deck, you may choose to gain 2 Max HP instead.",
+      "character": null,
+      "synergy_cards": [],
+      "notes": "拿牌时可选择+2最大生命值代替。卡组精简神器，有效控制卡组厚度同时增加血量。"
+    },
+    {
+      "id": "bird_faced_urn",
+      "name": "Bird-Faced Urn",
+      "tier": "rare",
+      "tier_score": 5.5,
+      "description": "Whenever you play a Power card, heal 2 HP.",
+      "character": null,
+      "synergy_cards": [
+        "echo_form",
+        "wraith_form",
+        "demon_form",
+        "defragment",
+        "creative_ai"
+      ],
+      "notes": "每张能力牌回复2血。能力多的卡组可获得可观续航，配合创造性AI效果极佳。"
+    },
+    {
+      "id": "calipers",
+      "name": "Calipers",
+      "tier": "rare",
+      "tier_score": 6.0,
+      "description": "Block is not removed at the start of your turn.",
+      "character": null,
+      "synergy_cards": [
+        "barricade",
+        "blur",
+        "entrench"
+      ],
+      "notes": "格挡不清零，等效于铁甲的壁垒被动效果。配合高格挡产出的卡组实现永久护甲。"
+    },
+    {
+      "id": "dead_branch",
+      "name": "Dead Branch",
+      "tier": "rare",
+      "tier_score": 7.5,
+      "description": "Whenever you exhaust a card, add a random card to your hand.",
+      "character": null,
+      "synergy_cards": [
+        "corruption",
+        "feel_no_pain",
+        "fiend_fire",
+        "sever_soul"
+      ],
+      "notes": "消耗牌时随机获得一张牌。配合铁甲战士的消耗体系堪称游戏最强组合，尤其是腐化。"
+    },
+    {
+      "id": "gambling_chip",
+      "name": "Gambling Chip",
+      "tier": "rare",
+      "tier_score": 7.0,
+      "description": "At the start of each combat, you may discard any number of cards from your draw pile, then draw that many.",
+      "character": null,
+      "synergy_cards": [],
+      "notes": "开局可重抽任意张起始手牌。极大降低鬼抽概率，万用强力启动遗物。"
+    },
+    {
+      "id": "ginger",
+      "name": "Ginger",
+      "tier": "rare",
+      "tier_score": 5.0,
+      "description": "You can no longer become Frail. Gain 1 Dexterity at the start of each turn.",
+      "character": null,
+      "synergy_cards": [],
+      "notes": "免疫虚弱且每回合+1敏捷。防守向强力遗物，永久免疫虚弱效果价值很高。"
+    },
+    {
+      "id": "incense_burner",
+      "name": "Incense Burner",
+      "tier": "rare",
+      "tier_score": 6.5,
+      "description": "Every 6 turns, gain 1 Intangible.",
+      "character": null,
+      "synergy_cards": [
+        "wraith_form",
+        "apparition"
+      ],
+      "notes": "每6回合获得1层无实体。每场战斗稳定1-2次免伤，安排得当可抵挡Boss大招。"
+    },
+    {
+      "id": "mango",
+      "name": "Mango",
+      "tier": "rare",
+      "tier_score": 4.0,
+      "description": "Upon pickup, gain 14 Max HP.",
+      "character": null,
+      "synergy_cards": [],
+      "notes": "拿起时+14最大生命值。纯粹的血量提升，增加容错率，配合百分比回复效果更好。"
+    },
+    {
+      "id": "old_coin",
+      "name": "Old Coin",
+      "tier": "rare",
+      "tier_score": 6.0,
+      "description": "Upon pickup, gain 300 Gold.",
+      "character": null,
+      "synergy_cards": [],
+      "notes": "拿起时获得300金币。商店路线神器，可以购买关键遗物或卡牌，大幅提升发育速度。"
+    },
+    {
+      "id": "peace_pipe",
+      "name": "Peace Pipe",
+      "tier": "rare",
+      "tier_score": 5.5,
+      "description": "At Rest Sites, you may remove a card from your deck.",
+      "character": null,
+      "synergy_cards": [],
+      "notes": "休息处可以移除卡牌。卡组精简的核心手段，是高质量构筑的关键遗物。"
+    },
+    {
+      "id": "prayer_wheel",
+      "name": "Prayer Wheel",
+      "tier": "rare",
+      "tier_score": 5.0,
+      "description": "Card rewards now have 4 cards to choose from instead of 3.",
+      "character": null,
+      "synergy_cards": [],
+      "notes": "卡牌奖励变为4选1。更容易找到想要的牌，卡组成型速度加快的万用遗物。"
+    },
+    {
+      "id": "shovel",
+      "name": "Shovel",
+      "tier": "rare",
+      "tier_score": 3.5,
+      "description": "At Rest Sites, you may dig for a relic instead of resting.",
+      "character": null,
+      "synergy_cards": [],
+      "notes": "休息处可挖掘遗物。额外遗物来源但牺牲了休息机会，血量充裕时收益可观。"
+    },
+    {
+      "id": "thread_and_needle",
+      "name": "Thread and Needle",
+      "tier": "rare",
+      "tier_score": 7.0,
+      "description": "Start each combat with 1 Plated Armor.",
+      "character": null,
+      "synergy_cards": [],
+      "notes": "开场获得1层板甲（每回合结束时获得4点格挡，攻击后减少1层）。极强开局防御遗物。"
+    },
+    {
+      "id": "tough_bandages",
+      "name": "Tough Bandages",
+      "tier": "rare",
+      "tier_score": 6.5,
+      "description": "Whenever you discard a card, gain 3 Block.",
+      "character": "SILENT",
+      "synergy_cards": [
+        "calculated_gamble",
+        "tactician",
+        "acrobatics",
+        "prepared",
+        "reflex"
+      ],
+      "notes": "静默猎手专属。弃牌时获得3格挡。弃牌贼核心防御组件，配合计算下注可快速叠甲。"
+    },
+    {
+      "id": "tingsha",
+      "name": "Tingsha",
+      "tier": "rare",
+      "tier_score": 6.5,
+      "description": "Whenever you discard a card, deal 3 damage to a random enemy.",
+      "character": "SILENT",
+      "synergy_cards": [
+        "calculated_gamble",
+        "tactician",
+        "acrobatics",
+        "prepared",
+        "reflex"
+      ],
+      "notes": "静默猎手专属。弃牌时造成3点伤害。弃牌贼核心输出组件，配合高弃牌量输出可观。"
+    },
+    {
+      "id": "tungsten_rod",
+      "name": "Tungsten Rod",
+      "tier": "rare",
+      "tier_score": 5.5,
+      "description": "Whenever you would lose HP, reduce the loss by 1.",
+      "character": null,
+      "synergy_cards": [
+        "pain",
+        "combust"
+      ],
+      "notes": "每次损失生命值减1。对多段低伤攻击效果显著，也能减少自伤牌的反噬。"
+    },
+    {
+      "id": "turnip",
+      "name": "Turnip",
+      "tier": "rare",
+      "tier_score": 5.0,
+      "description": "You can no longer become Weak. Gain 1 Strength at the start of each turn.",
+      "character": null,
+      "synergy_cards": [],
+      "notes": "免疫虚弱且每回合+1力量。进攻向强力遗物，永久免疫虚弱让输出更加稳定。"
+    },
+    {
+      "id": "unceasing_top",
+      "name": "Unceasing Top",
+      "tier": "rare",
+      "tier_score": 5.5,
+      "description": "Whenever you have no cards in hand during your turn, draw 1 card.",
+      "character": null,
+      "synergy_cards": [],
+      "notes": "手牌为0时自动抽牌。0费无限流核心，但需要精准控牌避免卡手。"
+    },
+    {
+      "id": "torii",
+      "name": "Torii",
+      "tier": "rare",
+      "tier_score": 5.5,
+      "description": "Whenever you would take 5 or less unblocked attack damage, reduce it to 1.",
+      "character": null,
+      "synergy_cards": [],
+      "notes": "受到5点以下伤害时降为1点。对于多段低伤敌人（如地精团伙）效果极佳。"
+    },
+    {
+      "id": "charons_ashes",
+      "name": "Charon's Ashes",
+      "tier": "rare",
+      "tier_score": 5.5,
+      "description": "Whenever you exhaust a card, deal 3 damage to all enemies.",
+      "character": "IRONCLAD",
+      "synergy_cards": [
+        "corruption",
+        "feel_no_pain",
+        "fiend_fire",
+        "sever_soul"
+      ],
+      "notes": "铁甲战士专属。消耗牌时AOE打3。配合铁甲消耗体系提供群体AOE伤害。"
+    },
+    {
+      "id": "the_abacus",
+      "name": "The Abacus",
+      "tier": "uncommon",
+      "tier_score": 4.5,
+      "description": "Whenever you shuffle your draw pile, gain 6 Block.",
+      "character": null,
+      "synergy_cards": [
+        "calculated_gamble",
+        "tactician",
+        "acrobatics"
+      ],
+      "notes": "洗牌时获得6格挡。配合大量过牌的卡组可反复触发，额外防御来源。"
+    },
+    {
+      "id": "astrolabe",
+      "name": "Astrolabe",
+      "tier": "boss",
+      "tier_score": 7.0,
+      "description": "Upon pickup, choose 3 cards from your deck to transform and upgrade them.",
+      "character": null,
+      "synergy_cards": [],
+      "notes": "选择3张牌转化并升级。卡组质量提升利器，适合移除废牌同时获得升级后的新牌。"
+    },
+    {
+      "id": "black_blood",
+      "name": "Black Blood",
+      "tier": "boss",
+      "tier_score": 5.5,
+      "description": "Replaces Burning Blood. At the end of combat, heal 12 HP.",
+      "character": "IRONCLAD",
+      "synergy_cards": [
+        "feed",
+        "reaper",
+        "offering"
+      ],
+      "notes": "燃烧之血升级版。战后回复12血。铁甲战士专属Boss遗物，大幅提升续航。"
+    },
+    {
+      "id": "black_star",
+      "name": "Black Star",
+      "tier": "boss",
+      "tier_score": 6.0,
+      "description": "Elites drop an additional relic when defeated.",
+      "character": null,
+      "synergy_cards": [],
+      "notes": "精英怪额外掉落一件遗物。精英路线收益翻倍，适合有信心挑战多精英的路线。"
+    },
+    {
+      "id": "busted_crown",
+      "name": "Busted Crown",
+      "tier": "boss",
+      "tier_score": 4.0,
+      "description": "Gain 1 Energy at the start of each turn. Card rewards now have 2 cards to choose from instead of 3.",
+      "character": null,
+      "synergy_cards": [],
+      "notes": "每回合+1能量，但卡牌奖励变为2选1。能量获取强大但严重影响卡组质量，卡组成型后选择更佳。"
+    },
+    {
+      "id": "calling_bell",
+      "name": "Calling Bell",
+      "tier": "boss",
+      "tier_score": 6.0,
+      "description": "Upon pickup, gain 1 relic and 3 Curses.",
+      "character": null,
+      "synergy_cards": [],
+      "notes": "获得3个诅咒和1件随机遗物。总收益高于表面，尤其有杜薇娃娃或暗石护符时。"
+    },
+    {
+      "id": "coffee_dripper",
+      "name": "Coffee Dripper",
+      "tier": "boss",
+      "tier_score": 6.5,
+      "description": "Gain 1 Energy at the start of each turn. You can no longer rest at Rest Sites.",
+      "character": null,
+      "synergy_cards": [],
+      "notes": "每回合+1能量但不能休息。高收益高代价遗物，适合有充足回复手段的卡组。"
+    },
+    {
+      "id": "cursed_key",
+      "name": "Cursed Key",
+      "tier": "boss",
+      "tier_score": 6.5,
+      "description": "Gain 1 Energy at the start of each turn. Whenever you open a chest, obtain a Curse.",
+      "character": null,
+      "synergy_cards": [],
+      "notes": "每回合+1能量但开宝箱得诅咒。最泛用的能量Boss遗物之一，有御守或杜薇娃娃时副作用很小。"
+    },
+    {
+      "id": "empty_cage",
+      "name": "Empty Cage",
+      "tier": "boss",
+      "tier_score": 6.5,
+      "description": "Upon pickup, remove 2 cards from your deck.",
+      "character": null,
+      "synergy_cards": [],
+      "notes": "移除2张牌。卡组精简的最佳选择之一，直接提升卡组质量，没有副作用。"
+    },
+    {
+      "id": "ectoplasm",
+      "name": "Ectoplasm",
+      "tier": "boss",
+      "tier_score": 5.0,
+      "description": "Gain 1 Energy at the start of each turn. You can no longer gain Gold.",
+      "character": null,
+      "synergy_cards": [],
+      "notes": "每回合+1能量但无法获得金币。对商店依赖度低时可以考虑，三回合后就回本。"
+    },
+    {
+      "id": "fusion_hammer",
+      "name": "Fusion Hammer",
+      "tier": "boss",
+      "tier_score": 6.0,
+      "description": "Gain 1 Energy at the start of each turn. You can no longer Smith at Rest Sites.",
+      "character": null,
+      "synergy_cards": [],
+      "notes": "每回合+1能量但不能敲牌。有充足升级手段（如蛋、转变）时副作用可控。"
+    },
+    {
+      "id": "holy_water",
+      "name": "Holy Water",
+      "tier": "boss",
+      "tier_score": 6.0,
+      "description": "Replaces Pure Water. At the start of each combat, add 3 Miracles to your hand.",
+      "character": "WATCHER",
+      "synergy_cards": [
+        "rushdown",
+        "inner_peace",
+        "tantrum",
+        "wheel_kick",
+        "vault"
+      ],
+      "notes": "圣水升级版。开场获得3张奇迹（共3能量）。观者专属，开局爆发力大幅提升。"
+    },
+    {
+      "id": "hovering_kite",
+      "name": "Hovering Kite",
+      "tier": "boss",
+      "tier_score": 5.5,
+      "description": "The first time you discard a card each turn, gain 1 Energy.",
+      "character": "SILENT",
+      "synergy_cards": [
+        "calculated_gamble",
+        "tactician",
+        "acrobatics",
+        "prepared"
+      ],
+      "notes": "静默猎手专属。每回合首次弃牌获得1能量。弃牌贼的强力能量来源。"
+    },
+    {
+      "id": "inserter",
+      "name": "Inserter",
+      "tier": "boss",
+      "tier_score": 5.5,
+      "description": "Every 2 turns after the first, gain 1 Orb slot (up to a maximum of 10).",
+      "character": "DEFECT",
+      "synergy_cards": [
+        "capacitor",
+        "defragment",
+        "consume",
+        "loop"
+      ],
+      "notes": "故障机器人专属。每2回合获得1球位。配合电容和扩容可达到极高球位数，消耗流核心。"
+    },
+    {
+      "id": "mark_of_pain",
+      "name": "Mark of Pain",
+      "tier": "boss",
+      "tier_score": 5.0,
+      "description": "Gain 1 Energy at the start of each turn. Start each combat with 2 Wounds in your draw pile.",
+      "character": "IRONCLAD",
+      "synergy_cards": [
+        "feel_no_pain",
+        "fiend_fire",
+        "sever_soul",
+        "true_grit"
+      ],
+      "notes": "铁甲战士专属。每回合+1能量但开局牌库塞2张伤口。铁甲的消耗体系可化解副作用。"
+    },
+    {
+      "id": "nuclear_battery",
+      "name": "Nuclear Battery",
+      "tier": "boss",
+      "tier_score": 6.0,
+      "description": "Replaces Cracked Core. At the start of each combat, channel 2 Plasma.",
+      "character": "DEFECT",
+      "synergy_cards": [
+        "meteor_strike",
+        "multi_cast",
+        "reboot",
+        "fission"
+      ],
+      "notes": "故障机器人专属。开局生成2个等离子球。提供大量能量，配合陨石打击等暴力输出。"
+    },
+    {
+      "id": "pandoras_box",
+      "name": "Pandora's Box",
+      "tier": "boss",
+      "tier_score": 7.5,
+      "description": "Upon pickup, transform all Strikes and Defends in your deck.",
+      "character": null,
+      "synergy_cards": [],
+      "notes": "转化所有打击和防御。将初始废牌随机转化为高质量卡牌，强度极高但有一定随机性。"
+    },
+    {
+      "id": "philosophers_stone",
+      "name": "Philosopher's Stone",
+      "tier": "boss",
+      "tier_score": 5.5,
+      "description": "Gain 1 Energy at the start of each turn. ALL enemies gain 1 Strength at the start of each turn.",
+      "character": null,
+      "synergy_cards": [],
+      "notes": "每回合+1能量但所有敌人每回合+1力量。高输出快速解决战斗的卡组适合选择。"
+    },
+    {
+      "id": "ring_of_the_serpent",
+      "name": "Ring of the Serpent",
+      "tier": "boss",
+      "tier_score": 5.5,
+      "description": "Replaces Ring of the Snake. At the start of each turn, draw 1 additional card.",
+      "character": "SILENT",
+      "synergy_cards": [
+        "grand_finale",
+        "tactician"
+      ],
+      "notes": "蛇环升级版。每回合多抽1张。静默猎手专属，持续且稳定的卡牌优势。"
+    },
+    {
+      "id": "runic_cube",
+      "name": "Runic Cube",
+      "tier": "boss",
+      "tier_score": 5.5,
+      "description": "Whenever you lose HP, draw 1 card.",
+      "character": "IRONCLAD",
+      "synergy_cards": [
+        "combust",
+        "offering",
+        "pain",
+        "hemokinesis"
+      ],
+      "notes": "铁甲战士专属。受伤时抽1张牌。配合铁甲自伤体系可快速过牌找关键卡。"
+    },
+    {
+      "id": "runic_dome",
+      "name": "Runic Dome",
+      "tier": "boss",
+      "tier_score": 5.5,
+      "description": "Gain 1 Energy at the start of each turn. You can no longer see enemy intents.",
+      "character": null,
+      "synergy_cards": [],
+      "notes": "每回合+1能量但看不到敌人意图。需要对敌人行动模式非常熟悉的玩家才能发挥价值。"
+    },
+    {
+      "id": "runic_pyramid",
+      "name": "Runic Pyramid",
+      "tier": "boss",
+      "tier_score": 8.0,
+      "description": "You no longer discard your hand at the end of your turn.",
+      "character": null,
+      "synergy_cards": [
+        "wraith_form",
+        "omniscience",
+        "establish"
+      ],
+      "notes": "手牌保留到下一回合。公认最强Boss遗物之一，完美控牌但需要小心手牌被塞满。"
+    },
+    {
+      "id": "sacred_bark",
+      "name": "Sacred Bark",
+      "tier": "boss",
+      "tier_score": 5.0,
+      "description": "Double the effectiveness of your Potions.",
+      "character": null,
+      "synergy_cards": [],
+      "notes": "药水效果翻倍。需要足够药水来源支撑，配合白兽雕像或药水腰带效果最佳。"
+    },
+    {
+      "id": "slavers_collar",
+      "name": "Slaver's Collar",
+      "tier": "boss",
+      "tier_score": 5.5,
+      "description": "Gain 1 Energy during each Boss and Elite combat.",
+      "character": null,
+      "synergy_cards": [],
+      "notes": "Boss和精英战+1能量。没有副作用的选择，虽然对普通战斗无加成但重要战斗都受益。"
+    },
+    {
+      "id": "snecko_eye",
+      "name": "Snecko Eye",
+      "tier": "boss",
+      "tier_score": 7.5,
+      "description": "At the start of your turn, draw 2 additional cards. All cards cost 0-3 Energy when played (random).",
+      "character": null,
+      "synergy_cards": [
+        "meteor_strike",
+        "whirlwind",
+        "bludgeon",
+        "skewer",
+        "omniscience"
+      ],
+      "notes": "每回合多抽2张但费用随机。高费牌卡组的最强遗物，费用波动可以提供极高上限。"
+    },
+    {
+      "id": "sozu",
+      "name": "Sozu",
+      "tier": "boss",
+      "tier_score": 5.5,
+      "description": "Gain 1 Energy at the start of each turn. You can no longer obtain Potions.",
+      "character": null,
+      "synergy_cards": [],
+      "notes": "每回合+1能量但无法获得药水。不需要药水的卡组可以放心选择。"
+    },
+    {
+      "id": "tiny_house",
+      "name": "Tiny House",
+      "tier": "boss",
+      "tier_score": 4.5,
+      "description": "Upon pickup, gain: 1 card (upgraded), 1 potion, 50 Gold, 5 Max HP, 1 Relic.",
+      "character": null,
+      "synergy_cards": [],
+      "notes": "拿起时获得多种小收益。一次性收益，没有持续效果，通常低于其他Boss遗物。"
+    },
+    {
+      "id": "velvet_choker",
+      "name": "Velvet Choker",
+      "tier": "boss",
+      "tier_score": 5.0,
+      "description": "Gain 1 Energy at the start of each turn. You cannot play more than 6 cards per turn.",
+      "character": null,
+      "synergy_cards": [],
+      "notes": "每回合+1能量但最多打6张牌。限制多段攻击构筑，适合每回合打少量高质量牌的卡组。"
+    },
+    {
+      "id": "violet_lotus",
+      "name": "Violet Lotus",
+      "tier": "boss",
+      "tier_score": 6.5,
+      "description": "Replaces Pure Water. Whenever you exit Calm, gain 2 additional Energy.",
+      "character": "WATCHER",
+      "synergy_cards": [
+        "tantrum",
+        "inner_peace",
+        "fear_no_evil",
+        "meditate"
+      ],
+      "notes": "观者专属。离开平静姿态时额外获得2能量。配合姿态切换流可每回合获得大量能量。"
+    },
+    {
+      "id": "wrist_blade",
+      "name": "Wrist Blade",
+      "tier": "boss",
+      "tier_score": 5.5,
+      "description": "Attacks that cost 0 deal 4 additional damage.",
+      "character": "SILENT",
+      "synergy_cards": [
+        "blade_dance",
+        "shiv",
+        "claw",
+        "slice"
+      ],
+      "notes": "静默猎手专属。0费攻击牌伤害+4。飞刀贼核心增伤遗物，每把飞刀+4伤害累积可观。"
+    },
+    {
+      "id": "brimstone",
+      "name": "Brimstone",
+      "tier": "shop",
+      "tier_score": 4.5,
+      "description": "At the start of your turn, gain 2 Strength. ALL enemies gain 1 Strength.",
+      "character": null,
+      "synergy_cards": [
+        "limit_break",
+        "spot_weakness",
+        "immolate",
+        "whirlwind"
+      ],
+      "notes": "每回合+2力量，但所有敌人也+1力量。高输出卡组的双刃剑，快速结束战斗是关键。"
+    },
+    {
+      "id": "chemical_x",
+      "name": "Chemical X",
+      "tier": "shop",
+      "tier_score": 5.5,
+      "description": "All X-cost cards now have their effects triggered twice.",
+      "character": null,
+      "synergy_cards": [
+        "whirlwind",
+        "skewer",
+        "reinforced_body",
+        "multi_cast",
+        "tempest",
+        "malaise"
+      ],
+      "notes": "X费用牌效果触发两次。X费用卡组的核心遗物，配合旋风斩或多重释放效果爆炸。"
+    },
+    {
+      "id": "frozen_eye",
+      "name": "Frozen Eye",
+      "tier": "shop",
+      "tier_score": 4.0,
+      "description": "You can now view your draw pile at any time. Scry effects are more effective.",
+      "character": null,
+      "synergy_cards": [],
+      "notes": "可以随时查看抽牌堆。信息价值极高，配合预见（Scry）机制效果更佳。"
+    },
+    {
+      "id": "hand_drill",
+      "name": "Hand Drill",
+      "tier": "shop",
+      "tier_score": 4.0,
+      "description": "Whenever you break an enemy's Block, apply 2 Vulnerable.",
+      "character": null,
+      "synergy_cards": [
+        "sword_boomerang",
+        "pummel",
+        "flame_barrier"
+      ],
+      "notes": "击破敌人格挡时上2层易伤。配合多段攻击破盾后再上易伤效果显著。"
+    },
+    {
+      "id": "lees_waffle",
+      "name": "Lee's Waffle",
+      "tier": "shop",
+      "tier_score": 6.5,
+      "description": "Upon pickup, heal all of your HP and increase your Max HP by 7.",
+      "character": null,
+      "synergy_cards": [],
+      "notes": "回满血且+7最大生命值。商店最值得买的遗物之一，性价比极高。"
+    },
+    {
+      "id": "medical_kit",
+      "name": "Medical Kit",
+      "tier": "shop",
+      "tier_score": 4.5,
+      "description": "You may now play Status cards. They Exhaust when played.",
+      "character": null,
+      "synergy_cards": [
+        "feel_no_pain",
+        "fiend_fire",
+        "sever_soul",
+        "evolve"
+      ],
+      "notes": "可打出状态牌并消耗。配合铁甲战士消耗体系，让伤口等状态牌变废为宝。"
+    },
+    {
+      "id": "membership_card",
+      "name": "Membership Card",
+      "tier": "shop",
+      "tier_score": 6.0,
+      "description": "All future purchases at the Merchant are 50% off.",
+      "character": null,
+      "synergy_cards": [],
+      "notes": "商店所有商品半价。商店流核心遗物，配合大量金币可每次商店买空所有商品。"
+    },
+    {
+      "id": "orange_pellets",
+      "name": "Orange Pellets",
+      "tier": "shop",
+      "tier_score": 7.0,
+      "description": "Whenever you play a Power, Attack, and Skill in the same turn, remove all of your debuffs.",
+      "character": null,
+      "synergy_cards": [
+        "biased_cognition",
+        "wraith_form",
+        "fasting",
+        "flex"
+      ],
+      "notes": "一回合内打出能力、攻击、技能各一，清除所有负面状态。消去偏差认知和幽魂形态负面的神器。"
+    },
+    {
+      "id": "orrery",
+      "name": "Orrery",
+      "tier": "shop",
+      "tier_score": 5.5,
+      "description": "Upon pickup, choose and add 5 cards to your deck.",
+      "character": null,
+      "synergy_cards": [],
+      "notes": "选择5张牌加入卡组。快速填充卡组需要的核心牌，大幅加速卡组成型。"
+    },
+    {
+      "id": "prismatic_shard",
+      "name": "Prismatic Shard",
+      "tier": "shop",
+      "tier_score": 3.5,
+      "description": "Card rewards now contain cards from all characters.",
+      "character": null,
+      "synergy_cards": [],
+      "notes": "卡牌奖励中出现所有角色牌。娱乐性遗物，可以玩跨角色构筑，但卡组稳定性下降。"
+    },
+    {
+      "id": "sling_of_courage",
+      "name": "Sling of Courage",
+      "tier": "shop",
+      "tier_score": 4.5,
+      "description": "At the start of each Elite combat, gain 2 Strength.",
+      "character": null,
+      "synergy_cards": [],
+      "notes": "精英战开场+2力量。精英路线的专属增伤，狩猎精英的首选商店遗物之一。"
+    },
+    {
+      "id": "strange_spoon",
+      "name": "Strange Spoon",
+      "tier": "shop",
+      "tier_score": 3.5,
+      "description": "Whenever you Exhaust a card, there is a 50% chance it does not Exhaust.",
+      "character": null,
+      "synergy_cards": [
+        "corruption",
+        "fiend_fire",
+        "sever_soul"
+      ],
+      "notes": "消耗牌有50%概率不消耗。与消耗体系有一定冲突，适合不想过度消耗关键牌的构筑。"
+    },
+    {
+      "id": "the_courier",
+      "name": "The Courier",
+      "tier": "shop",
+      "tier_score": 5.5,
+      "description": "The Merchant's inventory restocks every turn. All cards are 25% off.",
+      "character": null,
+      "synergy_cards": [],
+      "notes": "商店每回合补货且全场75折。配合会员卡实现无限购物，商店流两大核心之一。"
+    },
+    {
+      "id": "twisted_funnel",
+      "name": "Twisted Funnel",
+      "tier": "shop",
+      "tier_score": 4.5,
+      "description": "At the start of each combat, apply 4 Poison to ALL enemies.",
+      "character": "SILENT",
+      "synergy_cards": [
+        "catalyst",
+        "noxious_fumes",
+        "deadly_poison",
+        "poisoned_stab"
+      ],
+      "notes": "静默猎手专属。开场对所有敌人上4层毒。毒贼的强力启动遗物，无视人工制品。"
+    },
+    {
+      "id": "white_beast_statue",
+      "name": "White Beast Statue",
+      "tier": "shop",
+      "tier_score": 6.0,
+      "description": "At the end of each combat, gain a random Potion.",
+      "character": null,
+      "synergy_cards": [],
+      "notes": "每场战斗获得一瓶随机药水。药水流核心，配合圣树皮和药水腰带效果绝佳。"
+    },
+    {
+      "id": "toolbox",
+      "name": "Toolbox",
+      "tier": "shop",
+      "tier_score": 4.0,
+      "description": "At the start of each combat, add a random Colorless card to your hand (it costs 0 that turn).",
+      "character": null,
+      "synergy_cards": [],
+      "notes": "开场获得一张0费无色牌。额外灵活性和可能的惊喜，无色牌池中有不少强力牌。"
+    },
+    {
+      "id": "cauldron",
+      "name": "Cauldron",
+      "tier": "shop",
+      "tier_score": 4.5,
+      "description": "Upon pickup, gain 5 random Potions.",
+      "character": null,
+      "synergy_cards": [],
+      "notes": "获得5瓶随机药水。一次性药水补给，配合圣树皮效果翻倍。"
+    },
+    {
+      "id": "bloody_idol",
+      "name": "Bloody Idol",
+      "tier": "event",
+      "tier_score": 5.0,
+      "description": "Whenever you gain Gold, heal 5 HP.",
+      "character": null,
+      "synergy_cards": [],
+      "notes": "获得金币时回复5血。与金币相关的每一点都有治疗收益，配合多金币事件效果显著。"
+    },
+    {
+      "id": "cultist_headpiece",
+      "name": "Cultist Headpiece",
+      "tier": "event",
+      "tier_score": 2.0,
+      "description": "Replaces 'Strike' in combat with 'Caw...' You are a Cultist.",
+      "character": null,
+      "synergy_cards": [],
+      "notes": "战斗中'打击'变为'嘎...'！纯粹娱乐性遗物，没有实际战斗收益。"
+    },
+    {
+      "id": "enchiridion",
+      "name": "Enchiridion",
+      "tier": "event",
+      "tier_score": 4.5,
+      "description": "At the start of each combat, add a random Power card into your hand (it costs 0 that turn).",
+      "character": null,
+      "synergy_cards": [],
+      "notes": "开场获得一张0费随机能力牌。可能拿到核心能力直接起飞，随机性既可以是祝福也可以是诅咒。"
+    },
+    {
+      "id": "face_of_cleric",
+      "name": "Face of Cleric",
+      "tier": "event",
+      "tier_score": 3.5,
+      "description": "At the end of combat, heal 1 HP.",
+      "character": null,
+      "synergy_cards": [],
+      "notes": "战后回复1血。聊胜于无的续航效果，叠加多个来源的回复也还不错。"
+    },
+    {
+      "id": "golden_idol",
+      "name": "Golden Idol",
+      "tier": "event",
+      "tier_score": 5.5,
+      "description": "Enemies drop 25% more Gold.",
+      "character": null,
+      "synergy_cards": [],
+      "notes": "金币获取量+25%。财富积累的核心遗物，后续商店消费能力大幅提升。也可在事件中牺牲换取其他收益。"
+    },
+    {
+      "id": "juzu_bracelet",
+      "name": "Juzu Bracelet",
+      "tier": "event",
+      "tier_score": 3.0,
+      "description": "Normal enemy encounters are 75% less common in ? rooms.",
+      "character": null,
+      "synergy_cards": [],
+      "notes": "问号房间遇到普通敌人概率降低75%。效果微妙，对某些路线规划有益。"
+    },
+    {
+      "id": "mark_of_the_bloom",
+      "name": "Mark of the Bloom",
+      "tier": "event",
+      "tier_score": 3.0,
+      "description": "You can no longer heal.",
+      "character": null,
+      "synergy_cards": [],
+      "notes": "无法再回复生命。在花之事件中选择此遗物可获得最大生命值翻倍，但代价是无法治疗。"
+    },
+    {
+      "id": "necronomicon",
+      "name": "Necronomicon",
+      "tier": "event",
+      "tier_score": 6.5,
+      "description": "The first Attack played each turn that costs 2 or more is played twice.",
+      "character": null,
+      "synergy_cards": [
+        "bludgeon",
+        "uppercut",
+        "whirlwind",
+        "skewer",
+        "reach_heaven"
+      ],
+      "notes": "首张费用≥2的攻击牌打出两次。配合高费攻击牌收益极高，铁甲战士的重击流核心。"
+    },
+    {
+      "id": "neows_lament",
+      "name": "Neow's Lament",
+      "tier": "event",
+      "tier_score": 4.5,
+      "description": "Enemies in the first 3 combats have 1 HP.",
+      "character": null,
+      "synergy_cards": [],
+      "notes": "前三场战斗敌人只有1血。开局赠送的强力遗物，用完后消失。可以轻松击杀首只精英。"
+    },
+    {
+      "id": "nilrys_codex",
+      "name": "Nilry's Codex",
+      "tier": "event",
+      "tier_score": 5.5,
+      "description": "At the end of each turn, you may choose 1 of 3 random cards to add to your hand.",
+      "character": null,
+      "synergy_cards": [],
+      "notes": "回合末可从3张随机牌中选1张入手。卡组灵活性的极致，随时获取需要的应对牌。"
+    },
+    {
+      "id": "nloths_gift",
+      "name": "N'loth's Gift",
+      "tier": "event",
+      "tier_score": 3.5,
+      "description": "All non-boss enemies have 10% less HP.",
+      "character": null,
+      "synergy_cards": [],
+      "notes": "非Boss敌人HP-10%。比较鸡肋的遗物，牺牲一件遗物换取这个效果通常不划算。"
+    },
+    {
+      "id": "odd_mushroom",
+      "name": "Odd Mushroom",
+      "tier": "event",
+      "tier_score": 4.5,
+      "description": "Vulnerable deals 25% more damage (instead of 50%).",
+      "character": null,
+      "synergy_cards": [
+        "bash",
+        "shockwave",
+        "thunderclap",
+        "uppercut"
+      ],
+      "notes": "易伤只使你受到的伤害增加25%（而非50%）。防御向遗物，有效降低被易伤时的风险。"
+    },
+    {
+      "id": "red_mask",
+      "name": "Red Mask",
+      "tier": "event",
+      "tier_score": 4.0,
+      "description": "At the start of each combat, apply 1 Weak to ALL enemies.",
+      "character": null,
+      "synergy_cards": [],
+      "notes": "开场给所有敌人上1层虚弱。稳定的开局减攻效果，团队战斗中收益更高。"
+    },
+    {
+      "id": "spirit_poop",
+      "name": "Spirit Poop",
+      "tier": "event",
+      "tier_score": 1.0,
+      "description": "It's a piece of Spirit Poop. No effect.",
+      "character": null,
+      "synergy_cards": [],
+      "notes": "没有效果。纯粹搞笑遗物，可以喂给N'loth或者用其它方式处理掉。"
+    },
+    {
+      "id": "ssserpent_head",
+      "name": "Ssserpent Head",
+      "tier": "event",
+      "tier_score": 4.0,
+      "description": "Whenever you enter a ? room, gain 50 Gold.",
+      "character": null,
+      "synergy_cards": [],
+      "notes": "进入问号房间时获得50金币。金币来源稳定的遗物，问号房间多的路线收益可观。"
+    },
+    {
+      "id": "warped_tongs",
+      "name": "Warped Tongs",
+      "tier": "event",
+      "tier_score": 4.5,
+      "description": "At the start of your turn, upgrade a random card in your hand for the rest of combat.",
+      "character": null,
+      "synergy_cards": [],
+      "notes": "回合开始随机升级一张手牌（仅本场战斗）。免费升级效果，对多牌序卡组收益更高。"
+    },
+    {
+      "id": "gremlin_visage",
+      "name": "Gremlin Visage",
+      "tier": "event",
+      "tier_score": 2.5,
+      "description": "At the start of each combat, apply 1 Fear to ALL enemies.",
+      "character": null,
+      "synergy_cards": [],
+      "notes": "开场给所有敌人上1层恐惧（被攻击时输掉更多格挡）。非常罕见的遗物，效果中等。"
+    },
+    {
+      "id": "apparition",
+      "name": "Apparition",
+      "tier": "event",
+      "tier_score": 5.0,
+      "description": "Gain 5 Apparitions (0-cost cards that give 1 Intangible and Exhaust).",
+      "character": null,
+      "synergy_cards": [
+        "wraith_form",
+        "ghostly_armor"
+      ],
+      "notes": "获得5张幽灵（0费获得1层无实体后消耗）。最强生存事件之一，配合消耗体系无惧任何攻击。"
+    },
+    {
+      "id": "bites",
+      "name": "Bites",
+      "tier": "event",
+      "tier_score": 4.0,
+      "description": "Replace all Strikes with Bites (1-cost 7 damage, heal 2 HP). Max HP reduced by 5 per Bite.",
+      "character": null,
+      "synergy_cards": [],
+      "notes": "打击牌替换为咬击（回血攻击）。牺牲最大生命值换取续航，铁甲战士使用效果最好。"
+    },
+    {
+      "id": "ceramic_fish",
+      "name": "Ceramic Fish",
+      "tier": "common",
+      "tier_score": 2.5,
+      "description": "Whenever you add a card to your deck, gain 9 Gold.",
+      "character": null,
+      "synergy_cards": [],
+      "notes": "每增加一张卡牌获得9金币。聊胜于无的金币来源，适合需要大量拿牌的卡组。"
+    },
+    {
+      "id": "data_disk",
+      "name": "Data Disk",
+      "tier": "common",
+      "tier_score": 4.5,
+      "description": "Gain 1 Focus at the start of each combat.",
+      "character": "DEFECT",
+      "synergy_cards": [
+        "defragment",
+        "biased_cognition",
+        "cold_snap",
+        "ball_lightning"
+      ],
+      "notes": "故障机器人专属。开场+1集中。球位构筑的稳定增伤/增防遗物。"
+    },
+    {
+      "id": "damaru",
+      "name": "Damaru",
+      "tier": "common",
+      "tier_score": 4.0,
+      "description": "At the start of your turn, gain 1 Mantra.",
+      "character": "WATCHER",
+      "synergy_cards": [
+        "prostrate",
+        "prayer_wheel",
+        "worship",
+        "brilliance"
+      ],
+      "notes": "观者专属。每回合开始获得1点真言。真言/神格形态的稳步推进器。"
+    },
+    {
+      "id": "captains_wheel",
+      "name": "Captain's Wheel",
+      "tier": "uncommon",
+      "tier_score": 4.5,
+      "description": "At the start of the third turn, gain 18 Block.",
+      "character": null,
+      "synergy_cards": [],
+      "notes": "第3回合获得18格挡。第一轮洗牌后提供大额防御，适合需要启动时间的卡组。"
+    },
+    {
+      "id": "symbiotic_virus",
+      "name": "Symbiotic Virus",
+      "tier": "uncommon",
+      "tier_score": 4.0,
+      "description": "Upon pickup, channel a Dark orb.",
+      "character": "DEFECT",
+      "synergy_cards": [
+        "darkness",
+        "multi_cast",
+        "recursion",
+        "doom_and_gloom"
+      ],
+      "notes": "故障机器人专属。拿起时生成一个暗球。暗球构筑的开端，配合多重释放打出高额伤害。"
+    },
+    {
+      "id": "golden_eye",
+      "name": "Golden Eye",
+      "tier": "uncommon",
+      "tier_score": 4.0,
+      "description": "Whenever you Scry, Scry 2 additional cards.",
+      "character": null,
+      "synergy_cards": [
+        "cut_through_fate",
+        "third_eye",
+        "sand_of_time",
+        "foresight"
+      ],
+      "notes": "预见效果+2。观者专属，大幅强化预见机制的卡组操控能力。"
+    },
+    {
+      "id": "teardrop_locket",
+      "name": "Teardrop Locket",
+      "tier": "common",
+      "tier_score": 4.0,
+      "description": "Start each combat in Calm.",
+      "character": "WATCHER",
+      "synergy_cards": [
+        "tantrum",
+        "fear_no_evil",
+        "inner_peace",
+        "rushdown"
+      ],
+      "notes": "观者专属。开场进入平静姿态。直接启动观者核心姿态循环。"
+    },
+    {
+      "id": "runic_capacitor",
+      "name": "Runic Capacitor",
+      "tier": "uncommon",
+      "tier_score": 4.5,
+      "description": "Gain 3 Orb slots at the start of each combat.",
+      "character": "DEFECT",
+      "synergy_cards": [
+        "capacitor",
+        "defragment",
+        "loop",
+        "consume"
+      ],
+      "notes": "故障机器人专属。开场+3球位。球位构筑的加速组件，配合扩容进一步扩展。"
+    }
+  ]
+}
